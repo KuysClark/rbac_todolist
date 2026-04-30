@@ -55,6 +55,9 @@
           <button @click="goToLogin" class="btn btn-outline btn-sm">
             Back to Login
           </button>
+          <button @click="goToCalendar" class="btn btn-outline btn-sm ml-1">
+            Go to Calendar
+          </button>
         </div>
       </div>
     </div>
@@ -71,10 +74,9 @@ const newTodo = ref('')
 const router = useRouter()
 const todoStore = useTodoStore()
 
-// IMPORTANT: I-extract ang reactive properties
+
 const { todos, totalCount } = storeToRefs(todoStore)
 
-// I-extract ang actions (hindi kailangan ng storeToRefs)
 const { addTodo: addTodoAction, deleteTodo: deleteTodoAction, toggleTodo: toggleTodoAction } = todoStore
 
 const addTodo = () => {
@@ -94,5 +96,8 @@ const toggleTodo = (id) => {
 
 const goToLogin = () => {
   router.push('/login')
+}
+const goToCalendar = () => {
+  router.push('/calendar')
 }
 </script>
