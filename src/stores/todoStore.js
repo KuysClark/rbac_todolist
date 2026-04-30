@@ -52,8 +52,6 @@ export const useTodoStore = defineStore('todo', () => {
 
   async function addTodo(text) {
     if (!text.trim()) return
-    
-    // ✅ Tamang paraan - early return kung walang permission
     if (!auth.hasPermission('create')) {
       console.log('No permission to create todo')
       return
@@ -71,7 +69,7 @@ export const useTodoStore = defineStore('todo', () => {
   }
 
   async function deleteTodo(id) {
-    // ✅ Add permission check for delete
+    // Add permission check for delete
     if (!auth.hasPermission('delete')) {
       console.log('No permission to delete todo')
       return
@@ -86,7 +84,7 @@ export const useTodoStore = defineStore('todo', () => {
   }
 
   async function toggleTodo(id) {
-    // ✅ Add permission check for update
+    //check
     if (!auth.hasPermission('update')) {
       console.log('No permission to update todo')
       return

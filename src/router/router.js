@@ -1,6 +1,7 @@
 import { createRouter, createWebHistory } from 'vue-router'
 import LoginPage from '../views/LoginPage.vue'
 import TodoList from '../views/TodoList.vue'
+import Calendar from '@/views/Calendar.vue'
 
 const router = createRouter({
   history: createWebHistory(import.meta.env.BASE_URL),
@@ -21,6 +22,11 @@ const router = createRouter({
       path: '/todolist',
       name: 'todolist',
       component: TodoList
+    },
+     {
+      path: '/calendar',
+      name: 'calendar',
+      component: Calendar
     }
   ]
 })

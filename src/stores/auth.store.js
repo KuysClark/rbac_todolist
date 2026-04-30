@@ -59,6 +59,7 @@ export const useAuthStore = defineStore('auth', () => {
   return user.value.permission.includes(`todo_list:${perm}`)
 }
 
+
   return {
     isLoading,
     error,
